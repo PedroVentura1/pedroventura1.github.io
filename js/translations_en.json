@@ -1,7 +1,7 @@
 {
   "me": { "text": "About" },
   "work": { "text": "Work" },
-  "case": { "text": "Studycases", "mobileText": "Cases" },
+  "case": { "text": "Case studies", "mobileText": "Cases" },
   "inter": {
     "paragraphs": [
       {
